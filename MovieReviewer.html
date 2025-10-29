@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>MovieViewer</title>
+  <style>
+    body, html {
+      background-image: url("ImageFolder/Background.jpg");
+      background-repeat: no-repeat; 
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 35px;
+      color: rgb(161, 25, 45);
+    }
+
+    p {
+      text-align: center;
+      font-size: 18px;
+      color: rgb(43, 93, 40);
+    }
+
+    .first-class{
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      display: inline-block;
+      margin-left: 5px;
+    }
+
+    /* I have used display: inline-block code in order to align heading and link in a same line*/
+    .second-class{
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      display: inline-block;
+      margin-left: 695px;
+      font-weight: normal;
+    }
+
+    .total-container{
+      gap: 50px;       
+      display: flex;             
+      align-items: center;        
+      justify-content: center;      
+    }
+
+    .search-class {
+      width: 150px;         
+      height: 15px;
+      padding: 5px;    
+      font-size: 18px;   
+      text-align: center;
+    }
+
+    .button-class {
+      height: 30px;
+      width: 165px;
+      padding: 0 20px;
+      font-size: 18px;
+      cursor: pointer;
+      background-color: rgb(40, 73, 25);
+      color: white;
+    }  
+    
+    .Genre-class{
+      width: 150px;
+      height: 30px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    /* So a parent div class is created where inside there are sub div which contains h2, links, etc. */
+    /* If i make some changes to the parent div then the gap, margin will be equally changed for all child div classes */
+    .movies {
+      display: flex; /*It stores all the .movie child div class into a flex container, and display them in a horizontal manner*/
+      justify-content: center; /*It places the content in the center*/
+      gap: 150px; 
+      flex-wrap: wrap; /*Gives multiple rows*/
+      margin-top: 50px; /* Takes space above it and move downwards */
+      column-gap: 100px;
+      row-gap: 50px;
+    }
+
+    /* It's changes will reflect on the particular div classes/child classes only, not the whole parent class like .movies{}*/
+    .movie {
+      text-align: center; /*It will reflect on heading(h2) and links(a) all*/
+      width: 200px;
+    }
+
+    /*Changes here will reflect on images*/
+    .movie img {
+      width: 200px;
+      height: 250px;
+    }
+
+    /*Changes here will be reflected on headings*/
+    .movie h2 {
+      font-size: 16px;
+      margin: 10px;
+    }
+
+    /*Its changes will reflect on links*/
+    .movie a {
+      display: block; /*It will display all  links in a new line */
+      margin: 5px;
+      color: rgb(171, 209, 20);
+      text-decoration: none; /*It will remove the underline*/
+    }
+  </style>
+</head>
+<body>
+
+  <h1>MovieViewer</h1>
+  <p>World's top highly rated movies including their imdb and streaming links.</p>
+
+  <div class="total-container">
+    <form>
+      <select class="Genre-class">
+        <option>Drama</option>
+        <option>Thriller</option>
+        <option>Horror</option>
+        <option>Adventure</option>
+        <option>Biography</option>
+        <option>Fantasy</option>
+        <option>News</option>
+        <option>Mystery</option>
+        <option>Sci&Fi</option>
+      </select>
+
+      <input class="search-class" type="text" placeholder="Enter movie name" search="">
+      <button class="button-class" type="button" > Search </button>
+    </form>
+  </div>
+
+  <div class="movies">
+    <!-- Interstellar -->
+    <div class="movie">
+      <img src="ImageFolder/Interstellar.jpeg" alt="Interstellar Movie Poster">
+      <h2>Movie: Interstellar</h2>
+      <a href="https://www.imdb.com/title/tt0816692/?ref_=fn_all_ttl_1">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-interstellar-free-19788.5297302">Streaming Link</a>
+    </div>
+
+    <!-- Batman -->
+    <div class="movie">
+      <img src="ImageFolder/DarkNight.jpg" alt="Batman Movie Poster">
+      <h2>Movie: Batman</h2>
+      <a href="https://www.imdb.com/title/tt0468569/">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-the-dark-knight-free-19752.5297326">Streaming Link</a>
+    </div>
+
+    <!-- Superman -->
+    <div class="movie">
+      <img src="ImageFolder/Superman.jpeg" alt="Superman Movie Poster">
+      <h2>Movie: Superman</h2>
+      <a href="https://www.imdb.com/title/tt5950044/?ref_=fn_all_ttl_1">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-superman-free-127954.12428398">Streaming Link</a>
+    </div>
+
+    <!-- Shawshank -->
+    <div class="movie">
+      <img src="ImageFolder/shawshank.jpg" alt="Shawshank Movie Poster">
+      <h2>Movie: Shawshank</h2>
+      <a href="https://www.imdb.com/title/tt0111161/">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-the-shawshank-redemption-free-19679.5349142">Streaming Link</a>
+    </div>
+
+    <!-- Inception -->
+    <div class="movie">
+      <img src="ImageFolder/inception.jpg" alt="Inception Movie Poster">
+      <h2>Movie: Inception</h2>
+      <a href="https://www.imdb.com/title/tt1375666/?ref_=mv_close">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-inception-free-19764.5297266">Streaming Link</a>
+    </div>
+
+    <!-- Avatar -->
+    <div class="movie">
+      <img src="ImageFolder/avatar.jpg" alt="Avatar Movie Poster">
+      <h2>Movie: Avatar</h2>
+      <a href="https://www.imdb.com/title/tt0499549/?ref_=fn_all_ttl_1">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-avatar-free-19690.5297449">Streaming Link</a>
+    </div>
+
+    <!-- Titanic -->
+    <div class="movie">
+      <img src="ImageFolder/titanic.jpg" alt="Titanic Movie Poster">
+      <h2>Movie: Titanic</h2>
+      <a href="https://www.imdb.com/find/?q=Titanic&ref_=tt_nv_srb_sm">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-titanic-free-19586.5297602">Streaming Link</a>
+    </div>
+
+    <!-- Joker -->
+    <div class="movie">
+      <img src="ImageFolder/joker.jpg" alt="Joker Movie Poster">
+      <h2>Movie: Joker</h2>
+      <a href="https://www.imdb.com/title/tt7286456/?ref_=fn_all_ttl_1">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-joker-free-9766.5392645">Streaming Link</a>
+    </div>
+
+    <!-- OldBoy -->
+    <div class="movie">
+      <img src="ImageFolder/oldboy.jpg" alt="Joker Movie Poster">
+      <h2>Movie: Oldboy</h2>
+      <a href="https://www.imdb.com/title/tt0364569/?ref_=fn_all_ttl_1">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-oldboy-free-18866.5369461">Streaming Link</a>
+    </div>
+
+    <!-- The Godfather -->
+    <div class="movie">
+      <img src="ImageFolder/Godfather.jpg" alt="Joker Movie Poster">
+      <h2>Movie: The Godfather</h2>
+      <a href="https://www.imdb.com/title/tt0068646/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_The%2520God">IMDB: click me!</a>
+      <a href="https://cineb.rs/watch-movie/watch-the-godfather-free-19629.5297527">Streaming Link</a>
+    </div>
+  </div>
+
+<!-- I could have added these two again in a flex container and fix the alignment. But instead i used infinite inline block for this purpose. -->
+<h2 class="second-class">For more information:</h2>
+<a href="contact.html" class="first-class">Contact Here!</a>
+
+</body>
+</html>

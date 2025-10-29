@@ -1,0 +1,79 @@
+1. It tells about our document type and version of our document too and helps to transform it into the website.
+
+2. The html is the root element of our website and tells the language of our code which is English.
+
+3. In head(container contains data of website), title of our website is mentioned. Also charset support multiple languages, also define character encoding. Viewport is for responsiveness.
+
+4. CSS code is written inside style block and it helps to design the look of our html structure like giving color, font-size, padding, margining.
+<style>
+
+body{
+bg-image --> sets bg picture for whole page.
+bg_repat: no-repeat --> prevents the image from repeating.
+bg-size: fixed --> sets the image as a cover page by stretching it to the cover screen.
+bg-attachment: fixed --> image stays same while scrolling.
+margin: 0; -->removes default spacing around the page.
+padding: 0; -->removes default spacing around the page .
+color: #fff; --> makes every thing inside body of white text.
+}
+
+.class{}: a css class that can be applied to a particular element and make changes to it. Like we can apply it to a heading, paragraph, form, etc.
+
+It is applied to a heading.
+.first-class{
+	margin: 40px(top), 12px(sides), 10px(bottom) (It spaces around it).
+	
+}
+
+.second-class{} --> similar styling is used.
+
+It is a form container.
+.third-class{	
+        margin:0 auto 18px --> In short(no top margin, it is centered in the page (because auto balances 	left/right, 18px bottom margin)
+	(top margin-0, so no space above. left+right margin-auto, browser calculate equal left and right.
+	bottom margin=18px, which adds 18px space below)
+	margin-structure:
+	margin: 1px;(All sides)
+	margin: 20px 10px;(top bottom)
+	margin: 20px 10px 30px;(top left+right bottom)
+	margin: 20px 10px 30px 40px(top,right,bottom,left individually)	
+} 
+
+.third-class table{
+	width: 100%; --> table expands full box width
+	border-collapse: collapse; --> removes double spacing between table borders
+}
+
+.third-class td{
+	select every table cells that lives inside element with class third-classs.
+	padding: 10px 8px; --> top+bottom left+right. This will add breathing room, text and input are 	not glued to each other.
+	
+	vertical-align: middle; --> makes the content sit in the middle	 
+}
+
+input[type="text"], --> applies to text input fields
+input[type="email"], --> applies to email input fields
+select {             --> applies to dropdown menus, separating them with comma same style is used for 			 all
+  width: 100%;
+  height: 38px;
+  padding: 6px 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.radio-group{
+  display: flex; --> means it will display radio buttons in a row
+  gap: 18px;     --> spacing between radio options
+  align-items: center; --> vertically aligned
+  flex-wrap: wrap;     --> allows moving to next line if the first row is full
+
+}
+
+.inline-row{
+  display: flex; --> places country code dropdown + phone number input in one line
+  gap: 8px;      
+}
+
+
